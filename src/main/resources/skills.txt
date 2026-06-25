@@ -1,0 +1,20 @@
+Java
+Python
+Spring Boot
+MySQL
+HTML
+CSS
+JavaScript
+React
+Git
+AWS
+Docker
+Kubernetes
+MongoDB
+Hibernate
+REST API
+NodeJS
+Machine Learning
+TensorFlow
+PyTorch
+SQL
